@@ -1,0 +1,20 @@
+# Keep game files and personal/runtime data out of this documentation repository.
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+userconfig/
+cache/
+work/
+*.exe
+*.dll
+*.lnk
+*.sqlite
+*.sqlite-*
+*.db
+*.snapshot
+*.dmp
+*.log
+*.bak
+*.backup*
