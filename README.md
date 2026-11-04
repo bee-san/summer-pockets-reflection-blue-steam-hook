@@ -1,5 +1,7 @@
 # Summer Pockets REFLECTION BLUE — Japanese-only Steam hook
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 A community guide for extracting **Japanese-only text** from the Windows Steam release of **Summer Pockets REFLECTION BLUE** with LunaTranslator.
 
 In the tested setup, the default LucaSystem hook combined Japanese and Chinese in one stream. This custom hook separates the renderer streams, allowing Japanese to be selected on its own. It uses a module-relative address instead of a session-specific absolute address.
