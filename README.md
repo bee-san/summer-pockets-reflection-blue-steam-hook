@@ -1,6 +1,6 @@
 # Summer Pockets REFLECTION BLUE — Japanese-only Steam hook
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 A community guide for extracting **Japanese-only text** from the Windows Steam release of **Summer Pockets REFLECTION BLUE** with LunaTranslator.
 
